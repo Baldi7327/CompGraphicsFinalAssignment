@@ -7,6 +7,8 @@ Youtube Link: https://youtu.be/aKIg166pVss
 
 Texture Site Link: https://www.freepik.com/free-vector/abstract-hologram-gradient-background_4350032.htm#fromView=search&page=1&position=0&uuid=a5a45224-409a-41d9-9166-6130b70254fe&query=hologram 
 
+I am aware that the build shows the textures as an error as a result of the tag being changed in the new urp.
+
 I did not submit Assignment 1 and as such cant make any statments
 regarding improvements, however I feel the design chocies I made gave 
 some life to the little bit of information that was present in my small scene.
